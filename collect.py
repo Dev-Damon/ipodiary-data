@@ -271,6 +271,93 @@ def dart_min_shares(name):
     return None
 
 
+def _corp_code(name):
+    """38커뮤 종목명 → DART corp_code (최근 3개월 증권신고 공시 기준). 없으면 None."""
+    global _filings_cache
+    if _filings_cache is None:
+        end = datetime.now()
+        _filings_cache = _dart_list({
+            "bgn_de": (end - timedelta(days=89)).strftime("%Y%m%d"),
+            "end_de": end.strftime("%Y%m%d"),
+            "pblntf_detail_ty": "C001",
+        })
+    dname = _dart_name(name)
+    hit = next((x for x in _filings_cache if x["corp_name"] == dname), None)
+    return hit["corp_code"] if hit else None
+
+
+def _period_end(rec):
+    """'2026.11.27~11.30' → date(2026, 11, 30). 실패 시 None."""
+    m = re.match(r"(\d{4})\.(\d{2})\.(\d{2})\s*~\s*(\d{2})\.(\d{2})", rec.get("subscription_period") or "")
+    if not m:
+        return None
+    y, sm, sd, em, ed = map(int, m.groups())
+    try:
+        return datetime(y + (1 if em < sm else 0), em, ed).date()
+    except ValueError:
+        return None
+
+
+def mark_withdrawn(schedule):
+    """공모 철회 표시. 38커뮤는 철회 종목에 표시 없이 하루쯤 뒤 목록에서 지우기만 한다
+    (에이엔에이치스트럭쳐: DART 철회신고서 11/26, 38 삭제 11/27 오후 — 그동안 앱엔 정상 종목).
+    청약 전·중인 종목은 DART 철회신고서를 확인해 withdrawn=True로 표시하고,
+    38에서 사라져도 청약 마감 3일 뒤까지 목록에 남겨 앱이 '공모 철회'로 보여주게 한다."""
+    cache_path = os.path.join(OUT_DIR, "dart_withdrawn.json")
+    try:
+        with open(cache_path, encoding="utf-8") as f:
+            cache = json.load(f)
+    except Exception:
+        cache = {}
+    prev = []  # 지금까지 본 모든 종목(보관분) — 직전 수집에서 이미 빠진 종목도 잡는다
+    for fn in ("ipos_archive.json", "ipos.json"):
+        try:
+            with open(os.path.join(OUT_DIR, fn), encoding="utf-8") as f:
+                prev = json.load(f)
+            break
+        except Exception:
+            pass
+
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    names = {r["name"] for r in schedule}
+    # 38에서 빠진 종목 중 아직 청약 전·중이던 것(철회 의심) + 이미 철회 표시된 것
+    dropped = [
+        r for r in prev
+        if r.get("name") and r["name"] not in names
+        and (_period_end(r) or today) >= today - timedelta(days=3)
+    ]
+
+    span = {
+        "bgn_de": (today - timedelta(days=89)).strftime("%Y%m%d"),
+        "end_de": today.strftime("%Y%m%d"),
+    }
+    marked = 0
+    for rec in schedule + dropped:
+        name = rec["name"]
+        end = _period_end(rec)
+        if name not in cache and DART_KEY and (end is None or end >= today - timedelta(days=1)):
+            code = _corp_code(name)
+            if code:
+                rows = _dart_list({**span, "corp_code": code, "pblntf_ty": "C"})
+                w = next((x for x in rows if "철회신고서" in x["report_nm"]), None)
+                if w:
+                    d = w["rcept_dt"]
+                    cache[name] = f"{d[:4]}.{d[4:6]}.{d[6:]}"
+                    print(f"[DART] {name}: 철회신고서 {cache[name]}")
+                time.sleep(0.2)
+        if name in cache:
+            rec["withdrawn"] = True
+            rec["withdrawn_date"] = cache[name]
+            marked += 1
+
+    # 철회된 종목만 다시 붙인다(그냥 지나간 종목은 예전처럼 빠진다)
+    schedule = schedule + [r for r in dropped if r.get("withdrawn")]
+    with open(cache_path, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=1)
+    print(f"[보강] 공모 철회 {marked}종목")
+    return schedule
+
+
 MIN_SHARES_TRIES = 6  # 못 찾은 종목 재시도 한도(공시가 늦게 올라오는 경우 대비)
 
 
@@ -573,6 +660,8 @@ def main():
     enriched = sum(1 for r in schedule if "deposit_rate" in r or "refund_date" in r)
     print(f"[보강] 상세 정보 {enriched}/{len(schedule)}종목")
     schedule = add_min_shares(schedule)  # 최소청약수량 (DART)
+    if schedule:
+        schedule = mark_withdrawn(schedule)  # 공모 철회 (DART 철회신고서)
     listings = parse_listings(_fetch(LISTING_URL))
     print(f"[수집] 신규상장 {len(listings)}종목")
 
