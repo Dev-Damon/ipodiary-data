@@ -396,7 +396,7 @@
  {
   "name": "우리투자스팩1호",
   "subscription_period": "2026.12.02~12.03",
-  "confirmed_price": null,
+  "confirmed_price": 2000,
   "band": "2,000~2,000",
   "competition_rate": null,
   "underwriters": [
@@ -410,6 +410,7 @@
   "total_shares": 6500000,
   "mandatory_holding": "0.00%",
   "max_subscription": "80,000~90,000",
+  "institutional_rate": 1150.14,
   "deposit_rate": 1.0,
   "broker_conditions": [
    {
@@ -421,7 +422,7 @@
  {
   "name": "엔키화이트햇",
   "subscription_period": "2026.12.01~12.02",
-  "confirmed_price": null,
+  "confirmed_price": 16500,
   "band": "13,000~16,500",
   "competition_rate": null,
   "underwriters": [
@@ -431,17 +432,20 @@
   "market": "코스닥",
   "payment_date": "2026.12.04",
   "refund_date": "2026.12.04",
+  "listing_date": "2026.12.11",
   "par_value": 100,
   "total_shares": 1700000,
-  "mandatory_holding": "0.00%",
+  "mandatory_holding": "1.78%",
   "max_subscription": "14,000~17,000",
+  "institutional_rate": 933.57,
   "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "신영증권",
     "fee": 2000
    }
-  ]
+  ],
+  "min_shares": 50
  },
  {
   "name": "신영스팩12호",
@@ -872,5 +876,32 @@
    }
   ],
   "min_shares": 20
+ },
+ {
+  "name": "에이엔에이치스트럭쳐",
+  "subscription_period": "2026.11.27~11.30",
+  "confirmed_price": null,
+  "band": "11,200~13,600",
+  "competition_rate": null,
+  "underwriters": [
+   "NH투자증권"
+  ],
+  "detail_no": "2350",
+  "market": "코스닥",
+  "payment_date": "2026.12.02",
+  "refund_date": "2026.12.02",
+  "par_value": 500,
+  "total_shares": 2100000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "17,000~21,000",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "NH투자증권",
+    "fee": 2000
+   }
+  ],
+  "withdrawn": true,
+  "withdrawn_date": "2026.11.26"
  }
 ]
