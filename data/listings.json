@@ -13,8 +13,8 @@
   "listing_date": "2026.12.03",
   "current_price": null,
   "offer_price": 2000,
-  "opening_price": null,
-  "opening_vs_offer": "%",
+  "opening_price": 2400,
+  "opening_vs_offer": "20%",
   "first_day_close": null
  },
  {

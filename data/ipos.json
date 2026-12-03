@@ -25,6 +25,31 @@
   ]
  },
  {
+  "name": "BNK스팩4호",
+  "subscription_period": "2027.01.11~01.12",
+  "confirmed_price": null,
+  "band": "2,000~2,000",
+  "competition_rate": null,
+  "underwriters": [
+   "BNK투자증권"
+  ],
+  "detail_no": "2365",
+  "market": "코스닥",
+  "payment_date": "2027.01.14",
+  "refund_date": "2027.01.14",
+  "par_value": 100,
+  "total_shares": 7500000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "185,000~225,000",
+  "deposit_rate": 1.0,
+  "broker_conditions": [
+   {
+    "broker": "BNK투자증권",
+    "fee": 2000
+   }
+  ]
+ },
+ {
   "name": "범한메카텍(구.두산메카텍)",
   "subscription_period": "2026.12.17~12.18",
   "confirmed_price": null,
@@ -398,7 +423,7 @@
   "subscription_period": "2026.12.02~12.03",
   "confirmed_price": 2000,
   "band": "2,000~2,000",
-  "competition_rate": null,
+  "competition_rate": "145.33",
   "underwriters": [
    "우리투자증권"
   ],
@@ -424,7 +449,7 @@
   "subscription_period": "2026.12.01~12.02",
   "confirmed_price": 16500,
   "band": "13,000~16,500",
-  "competition_rate": null,
+  "competition_rate": "523.63:1",
   "underwriters": [
    "신영증권"
   ],
@@ -844,34 +869,6 @@
   "broker_conditions": [
    {
     "broker": "한국투자증권",
-    "fee": 2000
-   }
-  ],
-  "min_shares": 20
- },
- {
-  "name": "인텔리빅스",
-  "subscription_period": "2026.10.21~10.22",
-  "confirmed_price": 9000,
-  "band": "7,600~9,000",
-  "competition_rate": "1410.87:1",
-  "underwriters": [
-   "미래에셋증권"
-  ],
-  "detail_no": "2328",
-  "market": "코스닥",
-  "payment_date": "2026.10.26",
-  "refund_date": "2026.10.26",
-  "listing_date": "2026.10.30",
-  "par_value": 100,
-  "total_shares": 2500000,
-  "mandatory_holding": "6.14%",
-  "max_subscription": "31,000~37,000",
-  "institutional_rate": 1234.3,
-  "deposit_rate": 0.5,
-  "broker_conditions": [
-   {
-    "broker": "미래에셋증권",
     "fee": 2000
    }
   ],
