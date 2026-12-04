@@ -406,6 +406,7 @@
   "market": "코스닥",
   "payment_date": "2026.12.07",
   "refund_date": "2026.12.07",
+  "listing_date": "2026.12.14",
   "par_value": 100,
   "total_shares": 6500000,
   "mandatory_holding": "0.00%",
