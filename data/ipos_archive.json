@@ -416,7 +416,9 @@
     "broker": "한국투자증권",
     "fee": 2000
    }
-  ]
+  ],
+  "withdrawn": true,
+  "withdrawn_date": "2026.12.04"
  },
  {
   "name": "우리투자스팩1호",
