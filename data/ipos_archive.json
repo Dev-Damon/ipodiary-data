@@ -391,7 +391,9 @@
     "allocation_pct": 50.0,
     "fee": 2000
    }
-  ]
+  ],
+  "withdrawn": true,
+  "withdrawn_date": "2026.12.07"
  },
  {
   "name": "이노보테라퓨틱스",
