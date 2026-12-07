@@ -1,5 +1,51 @@
 [
  {
+  "name": "범한메카텍(구.두산메카텍)",
+  "subscription_period": "2027.01.25~01.26",
+  "confirmed_price": null,
+  "band": "22,800~28,000",
+  "competition_rate": null,
+  "underwriters": [
+   "NH투자증권",
+   "유진투자증권",
+   "BNK투자증권"
+  ],
+  "detail_no": "2364",
+  "market": "코스닥",
+  "payment_date": "2027.01.28",
+  "refund_date": "2027.01.28",
+  "par_value": 1000,
+  "total_shares": 8700000,
+  "mandatory_holding": "0.00%",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "NH투자증권",
+    "allocation": 669600,
+    "limit": null,
+    "role": null,
+    "allocation_pct": 46.5,
+    "fee": 2000
+   },
+   {
+    "broker": "유진투자증권",
+    "allocation": 669600,
+    "limit": null,
+    "role": null,
+    "allocation_pct": 46.5,
+    "fee": 2000
+   },
+   {
+    "broker": "BNK투자증권",
+    "allocation": 100800,
+    "limit": null,
+    "role": "인수",
+    "allocation_pct": 7.0,
+    "fee": 2000
+   }
+  ]
+ },
+ {
   "name": "씨아이에스케미칼",
   "subscription_period": "2027.01.21~01.22",
   "confirmed_price": null,
@@ -21,6 +67,43 @@
    {
     "broker": "KB증권",
     "fee": 1500
+   }
+  ]
+ },
+ {
+  "name": "태석광학",
+  "subscription_period": "2027.01.18~01.19",
+  "confirmed_price": null,
+  "band": "17,500~20,200",
+  "competition_rate": null,
+  "underwriters": [
+   "신한투자증권",
+   "대신증권"
+  ],
+  "detail_no": "2360",
+  "market": "코스닥",
+  "payment_date": "2027.01.21",
+  "refund_date": "2027.01.21",
+  "par_value": 500,
+  "total_shares": 2478000,
+  "mandatory_holding": "0.00%",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "신한투자증권",
+    "allocation": 346920,
+    "limit": null,
+    "role": null,
+    "allocation_pct": 70.0,
+    "fee": 2000
+   },
+   {
+    "broker": "대신증권",
+    "allocation": 148680,
+    "limit": null,
+    "role": null,
+    "allocation_pct": 30.0,
+    "fee": 2000
    }
   ]
  },
@@ -82,52 +165,6 @@
     "limit": 1500,
     "role": null,
     "allocation_pct": 16.7,
-    "fee": 2000
-   }
-  ]
- },
- {
-  "name": "범한메카텍(구.두산메카텍)",
-  "subscription_period": "2026.12.17~12.18",
-  "confirmed_price": null,
-  "band": "22,800~28,000",
-  "competition_rate": null,
-  "underwriters": [
-   "NH투자증권",
-   "유진투자증권",
-   "BNK투자증권"
-  ],
-  "detail_no": "2364",
-  "market": "코스닥",
-  "payment_date": "2026.12.22",
-  "refund_date": "2026.12.22",
-  "par_value": 1000,
-  "total_shares": 8700000,
-  "mandatory_holding": "0.00%",
-  "deposit_rate": 0.5,
-  "broker_conditions": [
-   {
-    "broker": "NH투자증권",
-    "allocation": 669600,
-    "limit": null,
-    "role": null,
-    "allocation_pct": 46.5,
-    "fee": 2000
-   },
-   {
-    "broker": "유진투자증권",
-    "allocation": 669600,
-    "limit": null,
-    "role": null,
-    "allocation_pct": 46.5,
-    "fee": 2000
-   },
-   {
-    "broker": "BNK투자증권",
-    "allocation": 100800,
-    "limit": null,
-    "role": "인수",
-    "allocation_pct": 7.0,
     "fee": 2000
    }
   ]
@@ -203,43 +240,6 @@
   "broker_conditions": [
    {
     "broker": "NH투자증권",
-    "fee": 2000
-   }
-  ]
- },
- {
-  "name": "태석광학",
-  "subscription_period": "2026.12.14~12.15",
-  "confirmed_price": null,
-  "band": "17,500~20,200",
-  "competition_rate": null,
-  "underwriters": [
-   "신한투자증권",
-   "대신증권"
-  ],
-  "detail_no": "2360",
-  "market": "코스닥",
-  "payment_date": "2026.12.17",
-  "refund_date": "2026.12.17",
-  "par_value": 500,
-  "total_shares": 2478000,
-  "mandatory_holding": "0.00%",
-  "deposit_rate": 0.5,
-  "broker_conditions": [
-   {
-    "broker": "신한투자증권",
-    "allocation": 346920,
-    "limit": null,
-    "role": null,
-    "allocation_pct": 70.0,
-    "fee": 2000
-   },
-   {
-    "broker": "대신증권",
-    "allocation": 148680,
-    "limit": null,
-    "role": null,
-    "allocation_pct": 30.0,
     "fee": 2000
    }
   ]
