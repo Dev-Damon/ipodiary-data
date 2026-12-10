@@ -1,5 +1,14 @@
 [
  {
+  "name": "데스틴파워",
+  "listing_date": "2026.12.22",
+  "current_price": null,
+  "offer_price": 6000,
+  "opening_price": null,
+  "opening_vs_offer": "%",
+  "first_day_close": null
+ },
+ {
   "name": "인터엑스",
   "listing_date": "2026.12.21",
   "current_price": null,
@@ -38,7 +47,7 @@
  {
   "name": "신영스팩12호",
   "listing_date": "2026.12.03",
-  "current_price": 1879,
+  "current_price": 1881,
   "offer_price": 2000,
   "opening_price": 2400,
   "opening_vs_offer": "20%",
@@ -47,7 +56,7 @@
  {
   "name": "유캐스트",
   "listing_date": "2026.11.30",
-  "current_price": 10080,
+  "current_price": 9850,
   "offer_price": 19000,
   "opening_price": 14050,
   "opening_vs_offer": "-26.05%",
@@ -56,7 +65,7 @@
  {
   "name": "엠비디",
   "listing_date": "2026.11.24",
-  "current_price": 2945,
+  "current_price": 2905,
   "offer_price": 7000,
   "opening_price": 5930,
   "opening_vs_offer": "-15.29%",
@@ -65,7 +74,7 @@
  {
   "name": "하나에어로다이내믹스",
   "listing_date": "2026.11.20",
-  "current_price": 7860,
+  "current_price": 7550,
   "offer_price": 5700,
   "opening_price": 10130,
   "opening_vs_offer": "77.72%",
@@ -74,7 +83,7 @@
  {
   "name": "에이엘로봇",
   "listing_date": "2026.11.18",
-  "current_price": 20700,
+  "current_price": 19670,
   "offer_price": 17600,
   "opening_price": 15100,
   "opening_vs_offer": "-14.2%",
@@ -83,7 +92,7 @@
  {
   "name": "옵토닉스",
   "listing_date": "2026.11.17",
-  "current_price": 7740,
+  "current_price": 7820,
   "offer_price": 12000,
   "opening_price": 31000,
   "opening_vs_offer": "158.33%",
@@ -92,7 +101,7 @@
  {
   "name": "영광와이케이엠씨",
   "listing_date": "2026.11.16",
-  "current_price": 7070,
+  "current_price": 7280,
   "offer_price": 11000,
   "opening_price": 16170,
   "opening_vs_offer": "47%",
@@ -101,7 +110,7 @@
  {
   "name": "넥스아이",
   "listing_date": "2026.11.12",
-  "current_price": 3580,
+  "current_price": 3795,
   "offer_price": 8000,
   "opening_price": 7620,
   "opening_vs_offer": "-4.75%",
@@ -119,7 +128,7 @@
  {
   "name": "동원파츠",
   "listing_date": "2026.11.10",
-  "current_price": 17290,
+  "current_price": 19410,
   "offer_price": 26500,
   "opening_price": 51100,
   "opening_vs_offer": "92.83%",
@@ -128,7 +137,7 @@
  {
   "name": "아이엠스팩1호",
   "listing_date": "2026.11.04",
-  "current_price": 1879,
+  "current_price": 1877,
   "offer_price": 2000,
   "opening_price": 2580,
   "opening_vs_offer": "29%",
@@ -137,7 +146,7 @@
  {
   "name": "이에스티",
   "listing_date": "2026.11.04",
-  "current_price": 3530,
+  "current_price": 3545,
   "offer_price": 12400,
   "opening_price": 15890,
   "opening_vs_offer": "28.15%",
@@ -146,7 +155,7 @@
  {
   "name": "래블업",
   "listing_date": "2026.11.03",
-  "current_price": 11100,
+  "current_price": 11120,
   "offer_price": 19000,
   "opening_price": 19000,
   "opening_vs_offer": "0%",
@@ -155,7 +164,7 @@
  {
   "name": "영광(구.영광공작소)",
   "listing_date": "2026.11.02",
-  "current_price": 6110,
+  "current_price": 6190,
   "offer_price": 17000,
   "opening_price": 21350,
   "opening_vs_offer": "25.59%",
@@ -164,19 +173,10 @@
  {
   "name": "크리에이츠",
   "listing_date": "2026.10.30",
-  "current_price": 4675,
+  "current_price": 4760,
   "offer_price": 15000,
   "opening_price": 12000,
   "opening_vs_offer": "-20%",
   "first_day_close": 9470
- },
- {
-  "name": "인텔리빅스",
-  "listing_date": "2026.10.30",
-  "current_price": 7780,
-  "offer_price": 9000,
-  "opening_price": 19290,
-  "opening_vs_offer": "114.33%",
-  "first_day_close": 31750
  }
 ]

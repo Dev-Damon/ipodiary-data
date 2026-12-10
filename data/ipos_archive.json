@@ -242,7 +242,9 @@
     "broker": "NH투자증권",
     "fee": 2000
    }
-  ]
+  ],
+  "withdrawn": true,
+  "withdrawn_date": "2026.12.10"
  },
  {
   "name": "엠디에스코리아",
@@ -272,7 +274,7 @@
  {
   "name": "데스틴파워",
   "subscription_period": "2026.12.11~12.14",
-  "confirmed_price": null,
+  "confirmed_price": 6000,
   "band": "8,000~11,000",
   "competition_rate": null,
   "underwriters": [
@@ -282,24 +284,27 @@
   "market": "코스닥",
   "payment_date": "2026.12.16",
   "refund_date": "2026.12.16",
+  "listing_date": "2026.12.22",
   "par_value": 500,
-  "total_shares": 2200000,
-  "mandatory_holding": "0.00%",
+  "total_shares": 2000000,
+  "mandatory_holding": "1.85%",
   "max_subscription": "9,000~11,000",
+  "institutional_rate": 217.02,
   "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "한국투자증권",
     "fee": 2000
    }
-  ]
+  ],
+  "min_shares": 20
  },
  {
   "name": "다비오",
   "subscription_period": "2026.12.09~12.10",
   "confirmed_price": 10000,
   "band": "12,300~16,600",
-  "competition_rate": null,
+  "competition_rate": "5.22:1",
   "underwriters": [
    "대신증권"
   ],
