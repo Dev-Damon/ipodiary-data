@@ -1,5 +1,14 @@
 [
  {
+  "name": "엠디에스코리아",
+  "listing_date": "2026.12.23",
+  "current_price": null,
+  "offer_price": null,
+  "opening_price": null,
+  "opening_vs_offer": "%",
+  "first_day_close": null
+ },
+ {
   "name": "데스틴파워",
   "listing_date": "2026.12.22",
   "current_price": null,
@@ -40,8 +49,8 @@
   "listing_date": "2026.12.11",
   "current_price": null,
   "offer_price": 16500,
-  "opening_price": null,
-  "opening_vs_offer": "%",
+  "opening_price": 40150,
+  "opening_vs_offer": "143.33%",
   "first_day_close": null
  },
  {
@@ -169,14 +178,5 @@
   "opening_price": 21350,
   "opening_vs_offer": "25.59%",
   "first_day_close": 21500
- },
- {
-  "name": "크리에이츠",
-  "listing_date": "2026.10.30",
-  "current_price": 4760,
-  "offer_price": 15000,
-  "opening_price": 12000,
-  "opening_vs_offer": "-20%",
-  "first_day_close": 9470
  }
 ]

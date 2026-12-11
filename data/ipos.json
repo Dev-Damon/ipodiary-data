@@ -232,6 +232,7 @@
   "market": "코스닥",
   "payment_date": "2026.12.17",
   "refund_date": "2026.12.17",
+  "listing_date": "2026.12.23",
   "par_value": 500,
   "total_shares": 2250000,
   "mandatory_holding": "0.00%",
@@ -243,33 +244,6 @@
     "fee": 2000
    }
   ]
- },
- {
-  "name": "KTE",
-  "subscription_period": "2026.12.14~12.15",
-  "confirmed_price": null,
-  "band": "19,000~23,000",
-  "competition_rate": null,
-  "underwriters": [
-   "NH투자증권"
-  ],
-  "detail_no": "2355",
-  "market": "코스닥",
-  "payment_date": "2026.12.17",
-  "refund_date": "2026.12.17",
-  "par_value": 500,
-  "total_shares": 2816000,
-  "mandatory_holding": "0.00%",
-  "max_subscription": "23,400~28,000",
-  "deposit_rate": 0.5,
-  "broker_conditions": [
-   {
-    "broker": "NH투자증권",
-    "fee": 2000
-   }
-  ],
-  "withdrawn": true,
-  "withdrawn_date": "2026.12.10"
  },
  {
   "name": "데스틴파워",
@@ -304,7 +278,7 @@
   "subscription_period": "2026.12.09~12.10",
   "confirmed_price": 8000,
   "band": "10,000~13,000",
-  "competition_rate": null,
+  "competition_rate": "1.60:1",
   "underwriters": [
    "한국투자증권",
    "BNK투자증권"
@@ -879,6 +853,61 @@
    }
   ],
   "min_shares": 20
+ },
+ {
+  "name": "크리에이츠",
+  "subscription_period": "2026.10.20~10.21",
+  "confirmed_price": 15000,
+  "band": "15,000~18,000",
+  "competition_rate": "6.92:1",
+  "underwriters": [
+   "삼성증권"
+  ],
+  "detail_no": "2323",
+  "market": "코스닥",
+  "payment_date": "2026.10.23",
+  "refund_date": "2026.10.23",
+  "listing_date": "2026.10.30",
+  "par_value": 200,
+  "total_shares": 1400000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "16,000~20,000",
+  "institutional_rate": 240.46,
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "삼성증권",
+    "fee": 2000
+   }
+  ],
+  "min_shares": 20
+ },
+ {
+  "name": "KTE",
+  "subscription_period": "2026.12.14~12.15",
+  "confirmed_price": null,
+  "band": "19,000~23,000",
+  "competition_rate": null,
+  "underwriters": [
+   "NH투자증권"
+  ],
+  "detail_no": "2355",
+  "market": "코스닥",
+  "payment_date": "2026.12.17",
+  "refund_date": "2026.12.17",
+  "par_value": 500,
+  "total_shares": 2816000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "23,400~28,000",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "NH투자증권",
+    "fee": 2000
+   }
+  ],
+  "withdrawn": true,
+  "withdrawn_date": "2026.12.10"
  },
  {
   "name": "마더스제약",
