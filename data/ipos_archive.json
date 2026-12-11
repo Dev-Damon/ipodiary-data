@@ -197,7 +197,7 @@
  {
   "name": "제논",
   "subscription_period": "2026.12.14~12.15",
-  "confirmed_price": null,
+  "confirmed_price": 8000,
   "band": "9,700~12,200",
   "competition_rate": null,
   "underwriters": [
@@ -208,7 +208,7 @@
   "payment_date": "2026.12.17",
   "refund_date": "2026.12.17",
   "par_value": 500,
-  "total_shares": 2200000,
+  "total_shares": 1760000,
   "mandatory_holding": "0.00%",
   "max_subscription": "13,000~16,000",
   "deposit_rate": 0.5,
@@ -217,7 +217,8 @@
     "broker": "삼성증권",
     "fee": 2000
    }
-  ]
+  ],
+  "min_shares": 20
  },
  {
   "name": "KTE",
@@ -249,7 +250,7 @@
  {
   "name": "엠디에스코리아",
   "subscription_period": "2026.12.14~12.15",
-  "confirmed_price": null,
+  "confirmed_price": 11500,
   "band": "9,500~11,500",
   "competition_rate": null,
   "underwriters": [
@@ -262,7 +263,7 @@
   "listing_date": "2026.12.23",
   "par_value": 500,
   "total_shares": 2250000,
-  "mandatory_holding": "0.00%",
+  "mandatory_holding": "1.07%",
   "max_subscription": "28,000~33,000",
   "deposit_rate": 0.5,
   "broker_conditions": [
@@ -270,7 +271,8 @@
     "broker": "미래에셋증권",
     "fee": 2000
    }
-  ]
+  ],
+  "min_shares": 20
  },
  {
   "name": "데스틴파워",
