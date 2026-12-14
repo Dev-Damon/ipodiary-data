@@ -207,10 +207,12 @@
   "market": "코스닥",
   "payment_date": "2026.12.17",
   "refund_date": "2026.12.17",
+  "listing_date": "2026.12.24",
   "par_value": 500,
   "total_shares": 1760000,
   "mandatory_holding": "0.00%",
   "max_subscription": "13,000~16,000",
+  "institutional_rate": 65.52,
   "deposit_rate": 0.5,
   "broker_conditions": [
    {
@@ -265,6 +267,7 @@
   "total_shares": 2250000,
   "mandatory_holding": "1.07%",
   "max_subscription": "28,000~33,000",
+  "institutional_rate": 879.92,
   "deposit_rate": 0.5,
   "broker_conditions": [
    {
