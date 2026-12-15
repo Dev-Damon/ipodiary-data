@@ -199,7 +199,7 @@
   "subscription_period": "2026.12.14~12.15",
   "confirmed_price": 8000,
   "band": "9,700~12,200",
-  "competition_rate": null,
+  "competition_rate": "123.88:1",
   "underwriters": [
    "삼성증권"
   ],
@@ -254,7 +254,7 @@
   "subscription_period": "2026.12.14~12.15",
   "confirmed_price": 11500,
   "band": "9,500~11,500",
-  "competition_rate": null,
+  "competition_rate": "1795.57:1",
   "underwriters": [
    "미래에셋증권"
   ],
@@ -282,7 +282,7 @@
   "subscription_period": "2026.12.11~12.14",
   "confirmed_price": 6000,
   "band": "8,000~11,000",
-  "competition_rate": null,
+  "competition_rate": "41.38:1",
   "underwriters": [
    "한국투자증권"
   ],
