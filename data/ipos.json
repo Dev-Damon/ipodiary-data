@@ -897,32 +897,5 @@
    }
   ],
   "min_shares": 20
- },
- {
-  "name": "KTE",
-  "subscription_period": "2026.12.14~12.15",
-  "confirmed_price": null,
-  "band": "19,000~23,000",
-  "competition_rate": null,
-  "underwriters": [
-   "NH투자증권"
-  ],
-  "detail_no": "2355",
-  "market": "코스닥",
-  "payment_date": "2026.12.17",
-  "refund_date": "2026.12.17",
-  "par_value": 500,
-  "total_shares": 2816000,
-  "mandatory_holding": "0.00%",
-  "max_subscription": "23,400~28,000",
-  "deposit_rate": 0.5,
-  "broker_conditions": [
-   {
-    "broker": "NH투자증권",
-    "fee": 2000
-   }
-  ],
-  "withdrawn": true,
-  "withdrawn_date": "2026.12.10"
  }
 ]
