@@ -1,5 +1,30 @@
 [
  {
+  "name": "바이다",
+  "subscription_period": "2027.02.02~02.03",
+  "confirmed_price": null,
+  "band": "7,000~9,000",
+  "competition_rate": null,
+  "underwriters": [
+   "NH투자증권"
+  ],
+  "detail_no": "2367",
+  "market": "코스닥",
+  "payment_date": "2027.02.05",
+  "refund_date": "2027.02.05",
+  "par_value": 100,
+  "total_shares": 2200000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "18,000~22,000",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "NH투자증권",
+    "fee": 2000
+   }
+  ]
+ },
+ {
   "name": "피지티",
   "subscription_period": "2027.01.26~01.27",
   "confirmed_price": null,
@@ -865,34 +890,6 @@
   "broker_conditions": [
    {
     "broker": "미래에셋증권",
-    "fee": 2000
-   }
-  ],
-  "min_shares": 20
- },
- {
-  "name": "티앤이코리아",
-  "subscription_period": "2026.10.20~10.21",
-  "confirmed_price": 15300,
-  "band": "12,600~15,300",
-  "competition_rate": "1253.39:1",
-  "underwriters": [
-   "신한투자증권"
-  ],
-  "detail_no": "2322",
-  "market": "코스닥",
-  "payment_date": "2026.10.23",
-  "refund_date": "2026.10.23",
-  "listing_date": "2026.10.29",
-  "par_value": 500,
-  "total_shares": 2400000,
-  "mandatory_holding": "29.52%",
-  "max_subscription": "20,000~24,000",
-  "institutional_rate": 1041.02,
-  "deposit_rate": 0.5,
-  "broker_conditions": [
-   {
-    "broker": "신한투자증권",
     "fee": 2000
    }
   ],

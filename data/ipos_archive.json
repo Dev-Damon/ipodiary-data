@@ -1,5 +1,30 @@
 [
  {
+  "name": "바이다",
+  "subscription_period": "2027.02.02~02.03",
+  "confirmed_price": null,
+  "band": "7,000~9,000",
+  "competition_rate": null,
+  "underwriters": [
+   "NH투자증권"
+  ],
+  "detail_no": "2367",
+  "market": "코스닥",
+  "payment_date": "2027.02.05",
+  "refund_date": "2027.02.05",
+  "par_value": 100,
+  "total_shares": 2200000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "18,000~22,000",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "NH투자증권",
+    "fee": 2000
+   }
+  ]
+ },
+ {
   "name": "피지티",
   "subscription_period": "2027.01.26~01.27",
   "confirmed_price": null,
