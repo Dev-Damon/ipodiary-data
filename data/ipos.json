@@ -626,16 +626,6 @@
    "한국투자증권"
   ],
   "detail_no": "2338",
-  "market": "코스닥",
-  "payment_date": "2026.11.10",
-  "refund_date": "2026.11.10",
-  "listing_date": "2026.11.17",
-  "par_value": 100,
-  "total_shares": 2200000,
-  "mandatory_holding": "5.62%",
-  "max_subscription": "9,000~11,000",
-  "institutional_rate": 1201.81,
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "한국투자증권",
