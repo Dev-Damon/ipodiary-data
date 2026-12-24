@@ -133,6 +133,31 @@
   ]
  },
  {
+  "name": "비앤비코리아",
+  "subscription_period": "2027.01.21~01.22",
+  "confirmed_price": null,
+  "band": "60,000~70,000",
+  "competition_rate": null,
+  "underwriters": [
+   "미래에셋증권"
+  ],
+  "detail_no": "2368",
+  "market": "코스닥",
+  "payment_date": "2027.01.26",
+  "refund_date": "2027.01.26",
+  "par_value": 500,
+  "total_shares": 2053000,
+  "mandatory_holding": "0.00%",
+  "max_subscription": "25,500~30,500",
+  "deposit_rate": 0.5,
+  "broker_conditions": [
+   {
+    "broker": "미래에셋증권",
+    "fee": 2000
+   }
+  ]
+ },
+ {
   "name": "이나인페이",
   "subscription_period": "2027.01.19~01.20",
   "confirmed_price": null,
