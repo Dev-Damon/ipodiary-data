@@ -167,14 +167,6 @@
    "한국투자증권"
   ],
   "detail_no": "2361",
-  "market": "코스닥",
-  "payment_date": "2027.01.22",
-  "refund_date": "2027.01.22",
-  "par_value": 500,
-  "total_shares": 6400000,
-  "mandatory_holding": "0.00%",
-  "max_subscription": "26,000~31,000",
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "한국투자증권",
@@ -796,16 +788,6 @@
    "하나증권"
   ],
   "detail_no": "2321",
-  "market": "코스닥",
-  "payment_date": "2026.11.17",
-  "refund_date": "2026.11.17",
-  "listing_date": "2026.11.24",
-  "par_value": 500,
-  "total_shares": 2000000,
-  "mandatory_holding": "0.00%",
-  "max_subscription": "25,000~30,000",
-  "institutional_rate": 187.1,
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "하나증권",
@@ -849,16 +831,6 @@
    "IBK투자증권"
   ],
   "detail_no": "2334",
-  "market": "코스닥",
-  "payment_date": "2026.11.13",
-  "refund_date": "2026.11.13",
-  "listing_date": "2026.11.20",
-  "par_value": 100,
-  "total_shares": 4400000,
-  "mandatory_holding": "4.16%",
-  "max_subscription": "50,000~65,000",
-  "institutional_rate": 1051.38,
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "IBK투자증권",
@@ -877,16 +849,6 @@
    "대신증권"
   ],
   "detail_no": "2331",
-  "market": "코스닥",
-  "payment_date": "2026.11.11",
-  "refund_date": "2026.11.11",
-  "listing_date": "2026.11.18",
-  "par_value": 500,
-  "total_shares": 2400000,
-  "mandatory_holding": "1.13%",
-  "max_subscription": "20,000~24,000",
-  "institutional_rate": 871.74,
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "대신증권",
@@ -933,16 +895,6 @@
    "대신증권"
   ],
   "detail_no": "2342",
-  "market": "코스닥",
-  "payment_date": "2026.11.09",
-  "refund_date": "2026.11.09",
-  "listing_date": "2026.11.16",
-  "par_value": 500,
-  "total_shares": 2300000,
-  "mandatory_holding": "7.21%",
-  "max_subscription": "19,000~23,000",
-  "institutional_rate": 1163.35,
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "대신증권",
@@ -961,16 +913,6 @@
    "한국투자증권"
   ],
   "detail_no": "2336",
-  "market": "코스닥",
-  "payment_date": "2026.11.06",
-  "refund_date": "2026.11.06",
-  "listing_date": "2026.11.12",
-  "par_value": 500,
-  "total_shares": 5000000,
-  "mandatory_holding": "0.06%",
-  "max_subscription": "20,000~25,000",
-  "institutional_rate": 66.58,
-  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "한국투자증권",
