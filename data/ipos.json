@@ -818,6 +818,16 @@
    "NH투자증권"
   ],
   "detail_no": "2335",
+  "market": "코스닥",
+  "payment_date": "2026.10.27",
+  "refund_date": "2026.10.27",
+  "listing_date": "2026.11.03",
+  "par_value": 500,
+  "total_shares": 2180000,
+  "mandatory_holding": "2.09%",
+  "max_subscription": "18,000~21,800",
+  "institutional_rate": 284.53,
+  "deposit_rate": 0.5,
   "broker_conditions": [
    {
     "broker": "NH투자증권",
